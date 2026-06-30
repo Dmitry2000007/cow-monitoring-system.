@@ -1,0 +1,420 @@
+gitignore
+# ===========================
+# Python общие исключения
+# ===========================
+
+# Байт-код Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальные окружения
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+.venv
+virtualenv/
+
+# Директории сборки
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Файлы установки
+pip-log.txt
+pip-delete-this-directory.txt
+pip-wheel-metadata/
+share/python-wheels/
+
+# ===========================
+# Файлы данных (НЕ загружаем!)
+# ===========================
+
+# Сырые данные - НЕ ЗАГРУЖАЕМ!
+data/raw/*
+data/processed/*
+*.csv
+*.xlsx
+*.xls
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# ML модели (обычно большие файлы)
+*.pkl
+*.pickle
+*.h5
+*.pb
+*.tflite
+*.onnx
+*.joblib
+models/
+*.model
+
+# Дампы баз данных
+*.sql
+*.dump
+*.backup
+*.bak
+
+# Логи
+*.log
+logs/
+*.pid
+*.pid.lock
+
+# ===========================
+# Переменные окружения (секреты!)
+# ===========================
+
+# Файлы с секретами - НИКОГДА не загружайте!
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Файлы с паролями
+*.secret
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.pfx
+*.jks
+
+# ===========================
+# IDE и редакторы
+# ===========================
+
+# VS Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+.idea/
+.idea/*
+*.swp
+*.swo
+*~
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+.sublime/
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+
+# Atom
+.atom/
+.config/
+.npm/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# ===========================
+# Системные файлы
+# ===========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Linux
+*~
+.directory
+*.swp
+*.swo
+
+# ===========================
+# Тестирование и покрытие
+# ===========================
+
+# Отчеты о покрытии
+.coverage
+.coverage.*
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+test-reports/
+junit.xml
+
+# ===========================
+# Документация (сгенерированная)
+# ===========================
+
+docs/_build/
+docs/build/
+site/
+_site/
+.gh-pages/
+
+# ===========================
+# Фреймворки и библиотеки
+# ===========================
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+*.ipynb_checkpoints
+
+# Flask
+instance/
+.webassets-cache
+.env
+
+# Django
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Streamlit
+.streamlit/
+.secrets.toml
+
+# FastAPI
+*.prof
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Docker
+.docker/
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Node.js (если будете использовать)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ===========================
+# Временные и резервные файлы
+# ===========================
+
+# Бэкапы
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# Временные файлы
+*.tmp
+*.temp
+*.cache
+*.cached
+
+# ===========================
+# Arduino / ESP32
+# ===========================
+
+# Arduino
+*.ino.preprocessed
+*.ino.d
+*.elf
+*.hex
+*.eep
+*.lst
+*.sym
+*.map
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# ===========================
+# Сборка и компиляция
+# ===========================
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# ===========================
+# ML и Data Science
+# ===========================
+
+# TensorFlow
+*.pb
+*.meta
+*.index
+*.data-*
+checkpoints/
+tensorboard/
+
+# PyTorch
+*.pth
+*.pt
+
+# JAX
+*.jax
+
+# MLflow
+mlruns/
+mlflow.db
+
+# DVC (Data Version Control)
+.dvc/
+*.dvc
+
+# ===========================
+# Прочее
+# ===========================
+
+# Файлы конфигурации с локальными настройками
+*.local
+*.dev
+*.test
+
+# Файлы профилирования
+*.prof
+*.pyprof
+
+# Установщики
+*.msi
+*.exe
+*.dmg
+*.pkg
+*.deb
+*.rpm
+
+# Архивы (обычно большие)
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ===========================
+# Специфичные для проекта
+# ===========================
+
+# Файлы с тестовыми данными
+test_data/
+sample_data/
+
+# Экспорты
+exports/
+exports/*
+
+# Отчеты
+reports/
+reports/*
+
+# Screenshots (если делаете скриншоты для документации)
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+
+# Конфигурационные файлы с паролями
+config.ini
+settings.ini
+secrets.ini
+
+# Файлы авторизации
+.htpasswd
+.htaccess
+
+# ===========================
+# Дополнительно для безопасности
+# ===========================
+
+# Не загружайте никакие файлы, содержащие:
+# - Пароли
+# - Токены доступа
+# - API ключи
+# - Персональные данные
+# - Коммерческую информацию
